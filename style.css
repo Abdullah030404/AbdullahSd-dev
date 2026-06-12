@@ -707,3 +707,40 @@ footer {
         gap: 0.8rem;
     }
 }
+
+/* Floating Audio Toggle HUD */
+.music-fab {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--background);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    transition: var(--transition);
+}
+
+.music-fab:hover {
+    background: var(--accent);
+    color: var(--background);
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+    .music-fab {
+        bottom: 1.5rem;
+        right: 1.5rem;
+        width: 42px;
+        height: 42px;
+        font-size: 0.95rem;
+    }
+}

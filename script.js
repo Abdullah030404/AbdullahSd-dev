@@ -147,4 +147,25 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // 5. FLOATING HUD BACKGROUND MUSIC TOGGLE
+    const musicToggle = document.getElementById('music-toggle');
+    const bgMusic = document.getElementById('bg-music');
+
+    if (musicToggle && bgMusic) {
+        // Set background music volume level to a comfortable value
+        bgMusic.volume = 0.3;
+
+        musicToggle.addEventListener('click', () => {
+            if (bgMusic.paused) {
+                bgMusic.play();
+                musicToggle.innerHTML = '<i class="fa-solid fa-volume-high"></i>';
+                musicToggle.style.boxShadow = '0 0 15px var(--accent)';
+            } else {
+                bgMusic.pause();
+                musicToggle.innerHTML = '<i class="fa-solid fa-volume-xmark"></i>';
+                musicToggle.style.boxShadow = '';
+            }
+        });
+    }
 });
