@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah | Software Engineer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h2>Abdullah<span>.</span></h2>
+
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#journey">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section / Player Profile -->
+    <section id="about">
+        <!-- Voxel Avatar -->
+        <div class="avatar-frame">
+            <img src="avatar.png" alt="Abdullah Character Avatar">
+        </div>
+
+        <div class="welcome-tag">
+            <i class="fa-solid fa-sparkles animate-pulse"></i> Welcome to my portfolio
+        </div>
+
+        <h1 id="hero-name">Hi, I'm <span class="name-highlight">Abdullah</span><span class="cursor-blink">|</span></h1>
+
+        <h2>I build robust and scalable software solutions.</h2>
+
+        <div class="gamified-badges">
+            <span class="badge">Software Engineer</span>
+            <span class="badge">Backend Developer</span>
+            <span class="badge">Problem Solver</span>
+        </div>
+
+        <div class="cta-buttons">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="#contact" class="btn-secondary">Get in Touch</a>
+        </div>
+
+        <div class="social-row">
+            <a href="#" aria-label="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:email@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills & Attributes</h2>
+
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>Languages</h3>
+                <ul>
+                    <li>C++</li>
+                    <li>Java</li>
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Tech</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>React</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>Databases</h3>
+                <ul>
+                    <li>MySQL</li>
+                    <li>Oracle</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Mission Logs // Projects</h2>
+
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>E-Commerce Backend</h3>
+                <p>
+                    Built with Java and Oracle to handle customer orders and transactions efficiently.
+                </p>
+                <h4>Tech Stack</h4>
+                <ul>
+                    <li>Java</li>
+                    <li>Oracle</li>
+                    <li>REST API</li>
+                </ul>
+                <div class="project-links">
+                    <a href="#" target="_blank"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                    <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Sentiment Analysis System</h3>
+                <p>
+                    Developed a machine learning model using Python and SVM to classify sentiments from text data.
+                </p>
+                <h4>Tech Stack</h4>
+                <ul>
+                    <li>Python</li>
+                    <li>Scikit-Learn</li>
+                    <li>Pandas</li>
+                </ul>
+                <div class="project-links">
+                    <a href="#" target="_blank"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                    <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Journey -->
+    <section id="journey">
+        <h2>Quest Progression</h2>
+
+        <div class="journey-list">
+            <div class="journey-item">
+                <h3>Software Developer Intern</h3>
+                <div class="journey-meta">Company Name | Sept 2025 - Mar 2026</div>
+                <ul>
+                    <li>
+                        Optimized C++ algorithms which reduced processing time by 15%.
+                    </li>
+                    <li>
+                        Collaborated in an Agile team to deliver new software features.
+                    </li>
+                    <li>
+                        Participated in testing and debugging to improve application reliability.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Let's Connect</h2>
+        <p>
+            I'm actively seeking opportunities in software engineering and backend development. 
+            Let's discuss how my technical expertise can contribute to your team.
+        </p>
+
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" required placeholder="Your name...">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required placeholder="Your email address...">
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" required placeholder="Subject...">
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" required placeholder="Write your message..."></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <h3>Connect With Me</h3>
+        <ul>
+            <li><a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+            <li><a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a></li>
+            <li><a href="mailto:email@example.com"><i class="fa-solid fa-envelope"></i> Email</a></li>
+        </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Abdullah. All Rights Reserved. // SYSTEM_STATUS: SECURE
+        </p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+
+</html>
