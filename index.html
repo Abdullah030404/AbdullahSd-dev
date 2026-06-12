@@ -8,7 +8,9 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Stylesheet -->
@@ -36,7 +38,7 @@
     <section id="about">
         <!-- Voxel Avatar -->
         <div class="avatar-frame">
-            <img src="avatar.png" alt="Abdullah Character Avatar">
+            <img src="image/avatar.png" alt="Abdullah Character Avatar">
         </div>
 
         <div class="welcome-tag">
@@ -45,23 +47,24 @@
 
         <h1 id="hero-name">Hi, I'm <span class="name-highlight">Abdullah</span><span class="cursor-blink">|</span></h1>
 
-        <h2>I build robust and scalable software solutions.</h2>
+        <h2>Exploring modern tech stacks by building practical and fun applications.</h2>
 
         <div class="gamified-badges">
-            <span class="badge">Software Engineer</span>
-            <span class="badge">Backend Developer</span>
-            <span class="badge">Problem Solver</span>
+            <span class="badge">Aspiring Software Engineer</span>
+            <span class="badge">Graduate CS Student</span>
         </div>
 
         <div class="cta-buttons">
             <a href="#projects" class="btn-primary">View Projects</a>
-            <a href="#contact" class="btn-secondary">Get in Touch</a>
+            <a href="#journey" class="btn-secondary">View Journey</a>
         </div>
 
         <div class="social-row">
-            <a href="#" aria-label="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="#" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
-            <a href="mailto:email@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/abdullahsd030404/" aria-label="LinkedIn" target="_blank"><i
+                    class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/Abdullah030404" aria-label="GitHub" target="_blank"><i
+                    class="fa-brands fa-github"></i></a>
+            <a href="mailto:abdullahsd030404@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
         </div>
     </section>
 
@@ -101,11 +104,11 @@
 
     <!-- Projects -->
     <section id="projects">
-        <h2>Mission Logs // Projects</h2>
+        <h2>Projects</h2>
 
         <div class="projects-container">
             <div class="project-card">
-                <h3>E-Commerce Backend</h3>
+                <h3>Local Business Dispatcher</h3>
                 <p>
                     Built with Java and Oracle to handle customer orders and transactions efficiently.
                 </p>
@@ -122,9 +125,9 @@
             </div>
 
             <div class="project-card">
-                <h3>Sentiment Analysis System</h3>
+                <h3>Dapur Kayu Food</h3>
                 <p>
-                    Developed a machine learning model using Python and SVM to classify sentiments from text data.
+                    Developed a website for a local restaurant to post on the food.
                 </p>
                 <h4>Tech Stack</h4>
                 <ul>
@@ -142,63 +145,91 @@
 
     <!-- Professional Journey -->
     <section id="journey">
-        <h2>Quest Progression</h2>
+        <h2>My Journey</h2>
 
         <div class="journey-list">
             <div class="journey-item">
                 <h3>Software Developer Intern</h3>
-                <div class="journey-meta">Company Name | Sept 2025 - Mar 2026</div>
+                <div class="journey-meta">Grape Valley Sdn Bhd | Sept 2025 - Mar 2026</div>
                 <ul>
                     <li>
-                        Optimized C++ algorithms which reduced processing time by 15%.
+                        Performed bug fixing and debugging in a staging and production environment using GitLab,
+                        ensuring system stability and successful deployment.
                     </li>
                     <li>
-                        Collaborated in an Agile team to deliver new software features.
+                        Collaborated with developers through code reviews and version control workflows to maintain code
+                        quality and prevent regressions.
                     </li>
                     <li>
-                        Participated in testing and debugging to improve application reliability.
+                        Set up and configured Microsoft Azure services for OCR integration to existing system to support
+                        cloud-based and AI-driven system enhancements.
+                    </li>
+                    <li>
+                        Implemented and tested OCR solutions to automate data extraction from documents, improving
+                        operational efficiency.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="journey-item">
+                <h3>Bachelor of Computer Science</h3>
+                <div class="journey-meta">UiTM | Oct 2022 - Mar 2026</div>
+                <ul>
+                    <li>
+                        Graduated with the Vice Chancellor's Award.
+                    </li>
+                    <li>
+                        Best Project Award, CDCS230, Computer and Mathematical Sciences Project Exhibition (COMMAX) 2025
                     </li>
                 </ul>
             </div>
         </div>
+        <div class="cta-buttons">
+            <a href="image/resume.pdf" target="_blank" download="Abdullah_Resume.pdf" class="btn-secondary">
+                <i class="fa-solid fa-file-pdf"></i> Download Resume
+            </a>
+        </div>
+
     </section>
 
     <!-- Contact -->
     <section id="contact">
         <h2>Let's Connect</h2>
         <p>
-            I'm actively seeking opportunities in software engineering and backend development. 
-            Let's discuss how my technical expertise can contribute to your team.
+            I am actively seeking opportunities in software engineering and backend development.
+            I look forward to discussing how my technical skills can benefit your organization.
         </p>
 
         <form>
             <label for="name">Name</label>
-            <input type="text" id="name" required placeholder="Your name...">
+            <input type="text" id="name" name="name" required placeholder="Your name...">
 
             <label for="email">Email</label>
-            <input type="email" id="email" required placeholder="Your email address...">
+            <input type="email" id="email" name="email" required placeholder="Your email address...">
 
             <label for="subject">Subject</label>
-            <input type="text" id="subject" required placeholder="Subject...">
+            <input type="text" id="subject" name="_subject" required placeholder="Subject...">
 
             <label for="message">Message</label>
-            <textarea id="message" rows="5" required placeholder="Write your message..."></textarea>
+            <textarea id="message" name="message" rows="5" required placeholder="Write your message..."></textarea>
 
             <button type="submit">Send Message</button>
         </form>
 
         <h3>Connect With Me</h3>
         <ul>
-            <li><a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
-            <li><a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a></li>
-            <li><a href="mailto:email@example.com"><i class="fa-solid fa-envelope"></i> Email</a></li>
+            <li><a href="https://www.linkedin.com/in/abdullahsd030404/" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+            <li><a href="https://github.com/Abdullah030404" target="_blank"><i class="fa-brands fa-github"></i>
+                    GitHub</a></li>
+            <li><a href="mailto:abdullahsd030404@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a></li>
         </ul>
     </section>
 
     <!-- Footer -->
     <footer>
         <p>
-            © 2026 Abdullah. All Rights Reserved. // SYSTEM_STATUS: SECURE
+            © 2026 Abdullah. All Rights Reserved.
         </p>
     </footer>
 

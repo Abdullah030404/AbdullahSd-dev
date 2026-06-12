@@ -4,13 +4,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (heroName) {
         const prefixText = "Hi, I'm ";
         const nameText = "Abdullah";
-        
+
         // Re-construct inner HTML with separate spans for animation
         heroName.innerHTML = `<span id="type-prefix"></span><span class="name-highlight" id="type-name"></span><span class="cursor-blink">|</span>`;
-        
+
         const prefixEl = document.getElementById('type-prefix');
         const nameEl = document.getElementById('type-name');
-        
+
         let i = 0;
         function typePrefix() {
             if (i < prefixText.length) {
@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 setTimeout(typeName, 150);
             }
         }
-        
+
         // Start typewriter after a short delay
         setTimeout(typePrefix, 400);
     }
@@ -39,37 +39,67 @@ document.addEventListener('DOMContentLoaded', () => {
     if (form) {
         form.addEventListener('submit', (e) => {
             e.preventDefault();
-            
+
             const submitBtn = form.querySelector('button[type="submit"]');
             const originalText = submitBtn.textContent;
-            
+
             // Disable all fields
             const inputs = form.querySelectorAll('input, textarea');
             inputs.forEach(input => input.disabled = true);
             submitBtn.disabled = true;
-            
+
             // Step 1: Connecting
             submitBtn.textContent = 'CONNECTING...';
-            
+
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                _subject: document.getElementById('subject').value,
+                message: document.getElementById('message').value
+            };
+
             setTimeout(() => {
                 // Step 2: Sending
-                submitBtn.textContent = 'SENDING TRANSMISSION...';
-                
-                setTimeout(() => {
-                    // Step 3: Success
-                    submitBtn.textContent = 'TRANSMISSION SUCCESSFUL';
-                    submitBtn.style.backgroundColor = '#10b981'; // green color
-                    
-                    setTimeout(() => {
-                        // Reset Form
-                        form.reset();
-                        inputs.forEach(input => input.disabled = false);
-                        submitBtn.disabled = false;
-                        submitBtn.textContent = originalText;
-                        submitBtn.style.backgroundColor = '';
-                    }, 2500);
-                    
-                }, 1500);
+                submitBtn.textContent = 'Sending...';
+
+                fetch("https://formsubmit.co/ajax/abdullahsd030404@gmail.com", {
+                    method: "POST",
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify(formData)
+                })
+                    .then(response => {
+                        if (response.ok) {
+                            // Step 3: Success
+                            submitBtn.textContent = 'Submitted Successfully';
+                            submitBtn.style.backgroundColor = '#10b981'; // green color
+
+                            setTimeout(() => {
+                                // Reset Form
+                                form.reset();
+                                inputs.forEach(input => input.disabled = false);
+                                submitBtn.disabled = false;
+                                submitBtn.textContent = originalText;
+                                submitBtn.style.backgroundColor = '';
+                            }, 2500);
+                        } else {
+                            throw new Error("Transmission error");
+                        }
+                    })
+                    .catch(error => {
+                        // Step 3: Error
+                        submitBtn.textContent = 'Fail to Send';
+                        submitBtn.style.backgroundColor = '#ef4444'; // red error color
+
+                        setTimeout(() => {
+                            inputs.forEach(input => input.disabled = false);
+                            submitBtn.disabled = false;
+                            submitBtn.textContent = originalText;
+                            submitBtn.style.backgroundColor = '';
+                        }, 2500);
+                    });
             }, 1000);
         });
     }
@@ -100,4 +130,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
     window.addEventListener('scroll', handleScroll);
     handleScroll(); // Initial run
+
+    // 4. SMOOTH SCROLL WITHOUT APPENDING HASH TO URL
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            
+            if (targetElement) {
+                targetElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
 });
